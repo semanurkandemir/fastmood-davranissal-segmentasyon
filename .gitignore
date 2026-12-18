@@ -3,6 +3,7 @@ veri/
 cikti/etiketler_*.csv
 *.csv
 !cikti/model_karsilastirma.csv
+!cikti/asama2_metrikler.csv
 
 # Ham Supabase çıktıları, anahtarlar, ortam dosyaları
 *.json
@@ -17,3 +18,7 @@ __pycache__/
 .venv/
 venv/
 .ipynb_checkpoints/
+
+# Satır düzeyinde OOF tahminleri
+cikti/_oof/
+*.npy
