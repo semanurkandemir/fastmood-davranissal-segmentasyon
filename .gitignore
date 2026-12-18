@@ -1,0 +1,19 @@
+# Katılımcı düzeyindeki (kişisel olabilecek) veriler — herkese açık depoya girmesin
+veri/
+cikti/etiketler_*.csv
+*.csv
+!cikti/model_karsilastirma.csv
+
+# Ham Supabase çıktıları, anahtarlar, ortam dosyaları
+*.json
+.env
+.env.*
+*.pem
+*.key
+
+# Python / derleme çıktısı
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
